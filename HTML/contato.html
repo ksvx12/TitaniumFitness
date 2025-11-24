@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula | Titanium Fitness</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">TITANIUM <span>FITNESS</span></a>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+            <ul class="nav-links" id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">A Academia</a></li>
+                <li><a href="modalidades.html">Modalidades</a></li>
+                <li><a href="espaco.html">O Espaço</a></li>
+                <li><a href="contato.html" class="active">Matrícula</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Agende sua Aula Experimental</h2>
+            <div class="contact-wrapper">
+                <form id="gymForm" onsubmit="handleGymSubmit(event)">
+                    <div class="form-control">
+                        <label>Nome Completo</label>
+                        <input type="text" id="name" required placeholder="DIGITE SEU NOME">
+                    </div>
+                    <div class="form-control">
+                        <label>Objetivo Principal</label>
+                        <select id="goal">
+                            <option>Hipertrofia (Ganhar Músculos)</option>
+                            <option>Emagrecimento</option>
+                            <option>Condicionamento Físico</option>
+                            <option>Saúde e Bem-estar</option>
+                        </select>
+                    </div>
+                    <div class="form-control">
+                        <label>Telefone / WhatsApp</label>
+                        <input type="tel" id="phone" required placeholder="(XX) 9XXXX-XXXX">
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Solicitar Free Pass</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Titanium Fitness. Força e Honra.</p>
+    </footer>
+    <script src="../JS/script.js"></script>
+</body>
+</html>
